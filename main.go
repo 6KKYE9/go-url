@@ -1,12 +1,13 @@
 // go-url 是处理 URL 的小工具。
 // 子命令：
-//   encode  对 URL 做百分号编码（常用于拼接参数）
-//   decode  把百分号编码还原
-//   host    提取域名（去掉协议、路径、端口）
-//   path    提取路径部分
-//   query   解析查询参数，逐行打印 key=value
-//   hash    生成一个短链风格的哈希（取 sha1 前 8 位）
-//   info    一次性给出 编码/host/path/hash
+//
+//	encode  对 URL 做百分号编码（常用于拼接参数）
+//	decode  把百分号编码还原
+//	host    提取域名（去掉协议、路径、端口）
+//	path    提取路径部分
+//	query   解析查询参数，逐行打印 key=value
+//	hash    生成一个短链风格的哈希（取 sha1 前 8 位）
+//	info    一次性给出 编码/host/path/hash
 package main
 
 import (
